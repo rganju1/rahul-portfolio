@@ -1,8 +1,6 @@
-# Rahul – Security Product Leader Portfolio
+# Hi I am Rahul 
 
-AI Product Manager building secure, production-grade AI systems for enterprise and regulated environments.I specialize in turning LLM capability into measurable, scalable, cost-aware, and compliance-ready products.
-
-I build AI products with security, compliance, and production execution at the core.
+I build AI products with security, compliance, and production execution at the core.I specialize in turning LLM capability into measurable, scalable, cost-aware, and compliance-ready products.
 ---
 
 ## Core Focus Areas
