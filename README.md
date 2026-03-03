@@ -5,16 +5,49 @@ specializing in AI/ML Security, Data Governance, Cloud Identity, Distributed Tra
 and large-scale AI systems.
 
 ## 🔥 About Me
-I am a Senior Security Product Leader with over 20 years of experience driving multi-year
-AI & Analytics product initiatives across global enterprises. I have deep expertise in:
+# Rahul Ganju – AI Systems & Product Execution Portfolio
 
-- AI/ML security & governance  
-- Dataset lineage, drift detection, telemetry & anomaly detection  
-- Distributed training & multi-node GPU orchestration  
-- Zero Trust, identity, secure service-to-service communication  
-- Cloud security & compliance across OCI, AWS, and GCP  
-- Executive storytelling, PRD development, roadmap strategy  
-- Customer engagement & design partner programs  
+## Overview
+This repository documents systems I’ve designed around LLM deployment, evaluation, cost modeling, and production tradeoffs.
+
+My focus is bridging AI capability with enterprise execution.
+
+---
+
+## Featured Projects
+
+### 1. AI Workload Readiness Framework
+Problem:
+Enterprise AI workloads fail due to infrastructure misalignment and unclear readiness metrics.
+
+What I Built:
+- Deployment scoring model
+- Risk classification logic
+- GPU capacity evaluation model
+- Execution tracking dashboard
+
+Tradeoffs:
+- Cost vs performance
+- Latency vs accuracy
+- Observability overhead
+
+What I’d Improve:
+- Add real-time telemetry ingestion
+- Automated anomaly alerts
+
+---
+
+### 2. RAG + Evaluation Pipeline
+Problem:
+RAG systems are deployed without measurable quality control.
+
+Architecture:
+- Embeddings → Vector DB → Retrieval → LLM
+- Evaluation harness (precision / hallucination scoring)
+- Cost-per-query model
+
+Key Insight:
+Evaluation must be first-class, not an afterthought.
 
 ## 🌐 Live Website
 Once GitHub Pages is enabled, the site will be available at:
